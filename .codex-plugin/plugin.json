@@ -1,0 +1,18 @@
+{
+  "name": "lex-ai-plugin",
+  "version": "0.1.0",
+  "description": "Lex agent skills for legal research and document reviews.",
+  "author": {
+    "name": "Local developer"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Lex",
+    "shortDescription": "Use Lex for legal research and document reviews.",
+    "longDescription": "Lex provides agent instructions for legal research, citations, and document reviews.",
+    "developerName": "Local developer",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "Help me use Lex for legal research or document review."
+  }
+}
