@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "lex-ai-plugins",
+  "description": "Claude Code plugins for Lex legal research and document reviews.",
+  "owner": {
+    "name": "Lex AI",
+    "email": "support@lex.iamt12e.co.zw"
+  },
+  "plugins": [
+    {
+      "name": "lex-ai",
+      "description": "Use Lex for legal research, source-backed citations, and document reviews.",
+      "source": "./plugins/codex",
+      "category": "productivity",
+      "homepage": "https://lex.iamt12e.co.zw"
+    }
+  ]
+}

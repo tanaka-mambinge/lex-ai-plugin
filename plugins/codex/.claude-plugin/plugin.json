@@ -1,0 +1,9 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "lex-ai",
+  "description": "Lex agent skills for legal research and document reviews.",
+  "version": "0.1.1",
+  "author": {
+    "name": "Lex AI"
+  }
+}
