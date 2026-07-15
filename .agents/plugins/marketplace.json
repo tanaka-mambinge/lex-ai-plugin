@@ -1,7 +1,7 @@
 {
   "name": "lex-ai-plugins",
   "interface": {
-    "displayName": "Lex AI"
+    "displayName": "Lex Ai"
   },
   "plugins": [
     {

@@ -7,13 +7,13 @@
   },
   "skills": "./skills/",
   "interface": {
-    "displayName": "Lex",
+    "displayName": "Lex Ai",
     "shortDescription": "Use Lex for legal research and document reviews.",
     "longDescription": "Lex provides agent instructions for legal research, citations, and document reviews.",
     "developerName": "Local developer",
     "category": "Productivity",
     "capabilities": [],
-    "defaultPrompt": "Help me use Lex for legal research or document review.",
+    "defaultPrompt": "What are the requirements for a valid contract under Zimbabwean law?",
     "composerIcon": "./assets/lex-logo.png",
     "logo": "./assets/lex-logo.png"
   }
