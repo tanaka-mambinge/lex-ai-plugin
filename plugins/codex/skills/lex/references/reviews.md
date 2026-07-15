@@ -42,7 +42,7 @@ and assumptions, findings grouped by issue, authority-backed analysis,
 recommended actions, and a source list. Put a precise clickable citation next
 to each material legal proposition. Use the normal Lex citation form:
 
-`[Document title](http://localhost:3197/d/<doc_id>?page=<page>&start_line=L<first>&end_line=L<last>)`
+`[Document title](https://lex.iamt12e.co.zw/d/<doc_id>?page=<page>&start_line=L<first>&end_line=L<last>)`
 
 For comparisons, include a concise change summary and explain the practical or
 legal effect of each material change.

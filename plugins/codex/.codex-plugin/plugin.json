@@ -1,6 +1,6 @@
 {
   "name": "lex-ai-plugin",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Lex agent skills for legal research and document reviews.",
   "author": {
     "name": "Local developer"
