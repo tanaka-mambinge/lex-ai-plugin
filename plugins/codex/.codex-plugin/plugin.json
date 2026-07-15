@@ -13,6 +13,8 @@
     "developerName": "Local developer",
     "category": "Productivity",
     "capabilities": [],
-    "defaultPrompt": "Help me use Lex for legal research or document review."
+    "defaultPrompt": "Help me use Lex for legal research or document review.",
+    "composerIcon": "./assets/lex-logo.png",
+    "logo": "./assets/lex-logo.png"
   }
 }

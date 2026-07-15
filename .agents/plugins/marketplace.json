@@ -1,0 +1,22 @@
+{
+  "name": "lex-ai-plugins",
+  "interface": {
+    "displayName": "Lex AI"
+  },
+  "plugins": [
+    {
+      "name": "lex-ai-plugin",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/tanaka-mambinge/lex-ai-plugin",
+        "path": "./plugins/codex",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
