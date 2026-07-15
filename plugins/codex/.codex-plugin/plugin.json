@@ -13,6 +13,7 @@
     "developerName": "Local developer",
     "category": "Productivity",
     "capabilities": [],
+    "websiteURL": "https://lex.iamt12e.co.zw",
     "defaultPrompt": "What are the requirements for a valid contract under Zimbabwean law?",
     "composerIcon": "./assets/lex-logo.png",
     "logo": "./assets/lex-logo.png"
